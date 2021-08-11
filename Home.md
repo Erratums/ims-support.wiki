@@ -8,7 +8,7 @@
 
 ---    
 
-## Online based an all in one solution for your business 
+## Online based all in one solution for your business 
 Inventory management is a strategic approach to planning, organizing, and controlling the flow of inventory across multiple sales channels and fulfillment centers. From distinguishing between good and bad inventory to preventing inventory losses, an automated inventory management system is the need for every business.      
 
 Are you afraid of unnecessary stockouts that disturb the flow of your value chain? In the digital age of technology, it is not wise to swear by obsolete methods. With Unicommerce’s efficient and robust inventory management solution you can sync your inventory in real-time across online sales channels. Furthermore, the system is GST-ready that eventually facilitates smooth order processing. 
