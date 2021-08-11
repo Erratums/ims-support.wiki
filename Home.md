@@ -19,22 +19,20 @@ Are you afraid of unnecessary stockouts that disturb the flow of your value chai
 - **Windows 10**
 - **Android**
 - **Web [PWA Support]** 
----
-![](https://raw.githubusercontent.com/wiki/Erratums/ims-support/images/ims-wall-1.jpg)
 
----
-## Login Screen    
-
-![](https://raw.githubusercontent.com/wiki/Erratums/ims-support/images/ims-login.png)
-
----
-## Home Page
-Completly customizable **Home Page**     
-
-![](https://raw.githubusercontent.com/wiki/Erratums/ims-support/images/ims-home-page.png)
-
----
-## User Access Manager
-Ability to customize access for each user.      
-
-![](https://raw.githubusercontent.com/wiki/Erratums/ims-support/images/ims-user-group.png)
+<table>
+    <tr>
+        <th>
+            <a href="https://raw.githubusercontent.com/wiki/Erratums/ims-support/images/ims-wall-1.jpg"><img src="https://raw.githubusercontent.com/wiki/Erratums/ims-support/images/ims-wall-1.jpg"></a>
+        </th>
+        <th>
+            <a href="https://raw.githubusercontent.com/wiki/Erratums/ims-support/images/ims-login.png"><img src="https://raw.githubusercontent.com/wiki/Erratums/ims-support/images/ims-login.png"></a>
+        </th>
+        <th>
+            <a href="https://raw.githubusercontent.com/wiki/Erratums/ims-support/images/ims-home-page.png"><img src="https://raw.githubusercontent.com/wiki/Erratums/ims-support/images/ims-home-page.png"></a>
+        </th>
+        <th>
+            <a href="https://raw.githubusercontent.com/wiki/Erratums/ims-support/images/ims-user-group.png"><img src="https://raw.githubusercontent.com/wiki/Erratums/ims-support/images/ims-user-group.png"></a>
+        </th>
+    </tr>
+</table>
