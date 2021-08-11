@@ -1,1 +1,37 @@
-Welcome to the ims-support wiki!
+<a href="https://ims.erratums.com"><h1 align="center">Integrated Management System</h1></a>
+<h4 align="center">Better Solutions for your business</h4>
+<p></p>
+
+<p align="center">
+    <a href="https://ims.erratums.com"><img alt="Logo" src="https://raw.githubusercontent.com/wiki/Erratums/ims-support/images/ims-logo.png" width="100"></a>    
+</p>
+
+---    
+
+## Online based an all in one solution for your business 
+Inventory management is a strategic approach to planning, organizing, and controlling the flow of inventory across multiple sales channels and fulfillment centers. From distinguishing between good and bad inventory to preventing inventory losses, an automated inventory management system is the need for every business.      
+
+Are you afraid of unnecessary stockouts that disturb the flow of your value chain? In the digital age of technology, it is not wise to swear by obsolete methods. With Unicommerce’s efficient and robust inventory management solution you can sync your inventory in real-time across online sales channels. Furthermore, the system is GST-ready that eventually facilitates smooth order processing. 
+
+---
+
+### **Platform Support**
+- **Windows 10**
+- **Android**
+- **Web [PWA Support]** 
+---
+![](https://raw.githubusercontent.com/wiki/Erratums/ims-support/images/ims-wall-1.jpg)
+
+---
+## Login Screen 
+![](https://raw.githubusercontent.com/wiki/Erratums/ims-support/images/ims-login.png)
+
+---
+## Home Page
+Completly customizable **Home Page**
+![](https://raw.githubusercontent.com/wiki/Erratums/ims-support/images/ims-home-page.png)
+
+---
+## User Access Manager
+Ability to customize access for each user. 
+![](https://raw.githubusercontent.com/wiki/Erratums/ims-support/images/ims-user-group.png)
