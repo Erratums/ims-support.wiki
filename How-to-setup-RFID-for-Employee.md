@@ -14,3 +14,4 @@ Follow below steps
 - Now this RFID card is linked to the new Employee
 - You can fill other details and handover the RFID card to that employee
 
+![](https://raw.githubusercontent.com/wiki/Erratums/ims-support/images/employee-rfid-uniqueid-point.png)
