@@ -1,4 +1,4 @@
-[![](https://raw.githubusercontent.com/wiki/Erratums/ims-support/images/ims-logo.png)](https://ims.erratums.com)
+[![](https://raw.githubusercontent.com/wiki/Erratums/ims-support/images/ims-logo-play-store.png)](https://ims.erratums.com)
 ### Erratum Solutions
 * [Visit our site](https://erratums.com)   
 * [Try IMS Now](https://ims.erratums.com)
