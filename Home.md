@@ -23,15 +23,18 @@ Are you afraid of unnecessary stockouts that disturb the flow of your value chai
 ![](https://raw.githubusercontent.com/wiki/Erratums/ims-support/images/ims-wall-1.jpg)
 
 ---
-## Login Screen 
+## Login Screen    
+
 ![](https://raw.githubusercontent.com/wiki/Erratums/ims-support/images/ims-login.png)
 
 ---
 ## Home Page
-Completly customizable **Home Page**
+Completly customizable **Home Page**     
+
 ![](https://raw.githubusercontent.com/wiki/Erratums/ims-support/images/ims-home-page.png)
 
 ---
 ## User Access Manager
-Ability to customize access for each user. 
+Ability to customize access for each user.      
+
 ![](https://raw.githubusercontent.com/wiki/Erratums/ims-support/images/ims-user-group.png)
