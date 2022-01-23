@@ -1,1 +1,1 @@
-Contact US: support@erratums.com
+[About IMS](https://ims.esapps.in/about) <div align="right">Contact US: <a href="mailto:support@erratums.com">support@erratums.com</a></div>
