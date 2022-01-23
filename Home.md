@@ -1,5 +1,5 @@
 <a href="https://ims.erratums.com"><h1 align="center">Integrated Management System</h1></a>
-<h4 align="center">Better Solutions for your business</h4>
+<h4 align="center">Online Stock and Inventory Management Software</h4>
 <p></p>
 
 <p align="center">
