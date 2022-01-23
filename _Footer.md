@@ -1,1 +1,2 @@
-[About IMS](https://ims.esapps.in/about) <div align="right">Contact US: <a href="mailto:support@erratums.com">support@erratums.com</a></div>
+Learn more about [**IMS**](https://ims.esapps.in/about) from [**Erratum Solutions**](https://erratums.com)
+<div align="right"><b>Contact US: <a href="mailto:support@erratums.com">support@erratums.com</a></b></div>
