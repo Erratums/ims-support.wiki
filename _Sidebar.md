@@ -2,6 +2,7 @@
 ### Erratum Solutions
 * [Visit our site](https://erratums.com)   
 * [Try IMS Now](https://ims.erratums.com)
+* <a href="https://ims.esapps.in/about" target="_blank">Try IMS Now</a>
 ### Social Media   
 * [Facebook Page](https://facebook.com/erratums)  
 * [Instagram Page](http://instagram.com/erratum.solutions)    
