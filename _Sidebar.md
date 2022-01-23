@@ -1,7 +1,7 @@
-[![](https://raw.githubusercontent.com/wiki/Erratums/ims-support/images/ims-logo-play-store.png)](https://ims.erratums.com)
+[![](https://raw.githubusercontent.com/wiki/Erratums/ims-support/images/ims-logo-play-store.png)](https://ims.esapps.in/about)
 ### Erratum Solutions
 * [Visit our site](https://erratums.com)   
-* [Try IMS Now](https://ims.erratums.com)
+* [Try IMS Now](https://ims.esapps.in/about)
 ### Social Media   
 * [Facebook Page](https://facebook.com/erratums)  
 * [Instagram Page](http://instagram.com/erratum.solutions)    
